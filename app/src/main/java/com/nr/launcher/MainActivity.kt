@@ -111,16 +111,13 @@ class MainActivity : AppCompatActivity() {
         scrollView.addView(contentContainer)
         rootContainer.addView(scrollView)
 
-        // Floating Bubble Menu di pojok kanan bawah
-        val bubble = TextView(this).apply {
-            text = "NR"
-            textSize = 14f
-            setTypeface(null, Typeface.BOLD)
-            setTextColor(Color.WHITE)
-            gravity = Gravity.CENTER
+        val bubble = ImageView(this).apply {
+            setImageResource(R.drawable.ic_launcher)
+            scaleType = ImageView.ScaleType.FIT_CENTER
+            setPadding(dp(2), dp(2), dp(2), dp(2))
             background = GradientDrawable().apply {
                 shape = GradientDrawable.OVAL
-                setColor(Color.parseColor("#E61E293B"))
+                setColor(Color.parseColor("#E60F172A"))
                 setStroke(dp(2), Color.parseColor("#38BDF8"))
             }
             elevation = dp(8).toFloat()
@@ -137,7 +134,7 @@ class MainActivity : AppCompatActivity() {
     }
 
     private fun showBubbleMenu() {
-        val styles = LauncherStyle.values()
+        val styles = LauncherStyle.entries.toTypedArray()
         val options = styles.map { it.label }.toTypedArray() + arrayOf("Refresh Daftar Aplikasi")
         AlertDialog.Builder(this)
             .setTitle("Menu NR Launcher")
