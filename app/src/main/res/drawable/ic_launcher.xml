@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+
+    <!-- Latar belakang bulat gelap -->
+    <path
+        android:fillColor="#0F172A"
+        android:pathData="M54,4 A50,50 0 1,1 53.9,4 Z" />
+
+    <!-- Ring aksen biru -->
+    <path
+        android:fillColor="#00000000"
+        android:pathData="M54,7 A47,47 0 1,1 53.9,7 Z"
+        android:strokeColor="#38BDF8"
+        android:strokeWidth="3" />
+
+    <!-- Huruf N -->
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M24,74 L24,34 L31,34 L46,60 L46,34 L53,34 L53,74 L46,74 L31,48 L31,74 Z" />
+
+    <!-- Huruf R -->
+    <path
+        android:fillColor="#38BDF8"
+        android:pathData="M60,74 L60,34 L76,34 C83,34 87,38 87,45 C87,51 84,55 79,56 L88,74 L80,74 L72,58 L67,58 L67,74 Z M67,40 L67,52 L75,52 C78,52 80,50 80,46 C80,42 78,40 75,40 Z" />
+</vector>
