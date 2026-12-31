@@ -1,7 +1,7 @@
 name: Build NR Launcher APK
 
 on:
-  workflow_dispatch: # Hanya jalan saat diklik manual di tab Actions
+  workflow_dispatch:
 
 jobs:
   build:
